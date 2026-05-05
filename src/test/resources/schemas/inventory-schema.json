@@ -1,0 +1,7 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "StoreInventory",
+  "description": "Map of pet status labels to their counts returned by GET /store/inventory",
+  "type": "object",
+  "additionalProperties": { "type": "integer" }
+}

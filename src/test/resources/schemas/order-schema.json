@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "Order",
+  "description": "An order placed for a pet in the Petstore",
+  "type": "object",
+  "properties": {
+    "id":       { "type": "integer" },
+    "petId":    { "type": "integer" },
+    "quantity": { "type": "integer" },
+    "shipDate": { "type": "string" },
+    "status":   { "type": "string" },
+    "complete": { "type": "boolean" }
+  }
+}
